@@ -1,0 +1,30 @@
+# Git Commands line by Ada
+
+***
+
+![](http://tech.hisasann.com/wp-content/uploads/octobiwan.jpg)
+
+***
+
+**Start new Git Project**
+> > git init
+
+
+**Check Status or Get to know something happened**
+> > git status 
+
+**Add all files to commit"**
+> > git add .
+
+**Commit change by...**
+> > git commit -am "Comment here"
+
+
+**Set remote git by**
+> > git push --set-upstream <repo_url> <branch>
+
+after set remote server just,
+> > git push
+
+**Every times you should "PULL" first before do anything**
+> > git pull
