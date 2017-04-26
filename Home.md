@@ -9,7 +9,9 @@
 
 ****Nativebase Installation****
 > > npm install native-base --save
+***
 > > npm install react-native-vector-icons --save
+
 and,
 > > react-native link
 
