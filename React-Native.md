@@ -15,6 +15,21 @@
 and,
 > > react-native link
 
+***
+
+# Follow this steps to run an app on Emu
+1. Run android emulator via avd (In case, you've installed Sdk, Avd, and other android things)
+
+> > android avd
+
+and then run emulator.
+
+2. Go to your react native project directory then,
+> > react-native run-android
+
+3. If you have got any problem just follow instrutions
+
+
 
 
 
