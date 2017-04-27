@@ -35,5 +35,6 @@ and then run emulator.
 # Mapping development server to android virtual device
 > > adb reverse tcp:8163 tcp:8163
 
+*(Can't find adb look at --> http://lifehacker.com/the-easiest-way-to-install-androids-adb-and-fastboot-to-1586992378)
 
 
