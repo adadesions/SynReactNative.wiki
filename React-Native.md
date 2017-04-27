@@ -27,6 +27,9 @@ and then run emulator.
 2. Go to your react native project directory then,
 > > react-native run-android
 
+2.1 For iOS
+> > react-native run-ios
+
 3. If you have got any problem just follow instrutions
 
 
