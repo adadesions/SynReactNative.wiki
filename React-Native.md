@@ -30,10 +30,10 @@ and then run emulator.
 2.1 For iOS
 > > react-native run-ios
 
-3. If you have got any problem just follow instrutions
+3. If you have got any problem just follow instructions
 
-
-
+# Mapping development server to android virtual device
+> > adb reverse tcp:8163 tcp:8163
 
 
 
