@@ -19,6 +19,10 @@ NativeBase official :: [Components](https://docs.nativebase.io/COMPONENTS.html#C
 and,
 > > react-native link
 
+## React-Router-Native
+npm install react-router-native --save 
+[tutorial site](https://reacttraining.com/react-router/native/guides/quick-start)
+
 ***
 
 # Follow this steps to run an app on Emu
