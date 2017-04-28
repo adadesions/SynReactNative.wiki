@@ -20,7 +20,8 @@ and,
 > > react-native link
 
 ## React-Router-Native
-npm install react-router-native --save 
+> >npm install react-router-native --save 
+
 [tutorial site](https://reacttraining.com/react-router/native/guides/quick-start)
 
 ***
