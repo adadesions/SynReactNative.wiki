@@ -9,6 +9,9 @@
 **Start new Git Project**
 > > git init
 
+** Clone project
+> > git clone https://github.com/adadesions/SynReactNative
+
 
 **Check Status or Get to know something happened**
 > > git status 
