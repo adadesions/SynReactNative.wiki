@@ -1,5 +1,5 @@
 # Git Commands line by Ada
-
+**CheatSheet : [PDF](https://education.github.com/git-cheat-sheet-education.pdf)**
 ***
 
 ![](http://tech.hisasann.com/wp-content/uploads/octobiwan.jpg)
@@ -43,6 +43,3 @@ after set remote server just,
 
 **Create new branch
 > > git branch -b <branch_name>
-
-
-**CheatSheet : [PDF](https://education.github.com/git-cheat-sheet-education.pdf)**
