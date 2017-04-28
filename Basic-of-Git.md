@@ -31,3 +31,14 @@ after set remote server just,
 
 **Every times you should "PULL" first before do anything**
 > > git pull
+
+# Branch
+**Current branch or Branch list
+> > git branch 
+
+**Move to other branch 
+> > git checkout <branch_name>
+
+
+**Create new branch
+> > git branch -b <branch_name>
