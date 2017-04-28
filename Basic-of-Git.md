@@ -16,6 +16,7 @@
 **Check Status or Get to know something happened**
 > > git status 
 
+
 **Add all files to commit"**
 > > git add .
 
@@ -42,3 +43,6 @@ after set remote server just,
 
 **Create new branch
 > > git branch -b <branch_name>
+
+
+**CheatSheet : [PDF](https://education.github.com/git-cheat-sheet-education.pdf)**
