@@ -42,3 +42,8 @@ and then run emulator.
 *(Can't find adb look at --> http://lifehacker.com/the-easiest-way-to-install-androids-adb-and-fastboot-to-1586992378)
 
 
+# Components Libs
+
+1. [Nativebase](https://nativebase.io/)
+
+2. [React Native Elements](https://github.com/react-native-training/react-native-elements)
